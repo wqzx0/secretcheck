@@ -1,6 +1,6 @@
 # Secretcheck
 
-![Python](https://img.shields.io/badge/Python-3.12%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
+![Python](https://img.shields.io/badge/Python-3.15%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
 
 A lightweight local source-code checker for potential accidentally exposed secret-like patterns. Developed by [wqzx0](https://github.com/wqzx0).
 
@@ -12,7 +12,9 @@ A lightweight local source-code checker for potential accidentally exposed secre
 
 ## Quick start
 
-Requires Python 3.12+; standard library only.
+Recommended interpreter: Python 3.15.3 (`.python-version`).
+
+Requires Python 3.15+; standard library only.
 
 ```bash
 git clone https://github.com/wqzx0/secretcheck.git
