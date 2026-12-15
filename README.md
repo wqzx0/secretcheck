@@ -1,122 +1,34 @@
 # Secretcheck
 
-Local source-code scanner for accidentally committed API-key-like patterns.
+![Python](https://img.shields.io/badge/Python-3.12%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
 
-School Purpose Only.
+A lightweight local source-code checker for potential accidentally exposed secret-like patterns. Developed by [wqzx0](https://github.com/wqzx0).
 
-## Overview
+## Features
 
-Secretcheck is a polished educational cybersecurity utility by LayerByte. It focuses on one practical defensive concept and keeps the implementation small enough for students to read, run, and understand.
+- Pattern-based inspection of local files and directories
+- Reports file paths and character positions without matched values
+- File SHA-256 fingerprints and inspection utilities
 
-Accidentally committed secrets are a common risk, and students should learn how to inspect code locally before sharing it.
+## Quick start
 
-## Highlights
-
-- Scans local files for secret-like patterns
-- Keeps findings local
-- Encourages review before publishing
-
-## Feature Set
-
-- Clear command-line or local application workflow
-- Beginner-readable validation and error handling
-- Copy-friendly output for notes, screenshots, and reports
-- Conservative behavior designed around local or authorized data
-- No exploit code, malware behavior, credential theft, brute forcing, or destructive actions
-
-## Supported Inputs
-
-- Local source-code folders
-- Text files selected by the user
-
-## Requirements
-
-- Python 3.12 or newer
-- No third-party packages required
-
-## Installation
-
-Clone the repository and open the project folder:
+Requires Python 3.12+; standard library only.
 
 ```bash
-git clone https://github.com/LayerByte/secretcheck.git
+git clone https://github.com/wqzx0/secretcheck.git
 cd secretcheck
-```
-
-Then prepare the project with the standard toolchain:
-
-```bash
-python --version
 ```
 
 ## Usage
 
-Start with the help command or the default run command:
-
 ```bash
+python main.py --mode secrets --dir .
+python main.py --mode secrets --file main.py
 python main.py --help
 ```
 
-## Example Workflow
+## Limitations and responsible use
 
-1. Open the project folder.
-2. Run the help command.
-3. Provide a small authorized sample input.
-4. Review the report and compare it with the source code.
+Only inspect files you own or have permission to review. Results are informational. Detection is heuristic and can miss secrets or report false positives. Finding paths may be sensitive; rotate any genuine exposed credential.
 
-Example run:
-
-```bash
-python main.py --help
-```
-
-## Expected Output
-
-A local findings report with file paths and pattern categories for manual review.
-
-Output is intended to be readable in the terminal or application window and easy to copy into a school report or defensive analysis note.
-
-## Safety Scope
-
-- Use only on systems, files, domains, and data you own or have permission to inspect.
-- Treat paths, hostnames, hashes, and log entries as potentially sensitive before sharing output.
-- Prefer small sample files when learning how the tool works.
-- Do not use the project for unauthorized scanning, exploitation, credential attacks, persistence, evasion, or destructive activity.
-
-## Learning Goals
-
-- Practice safe input validation and graceful error messages.
-- Understand the defensive concept behind the tool.
-- Learn how a focused security utility is organized in Python.
-- Compare raw input with structured output.
-- Build habits around permission, documentation, and responsible testing.
-
-## Development Notes
-
-Keep functions small, prefer explicit validation, and use the standard library unless a dependency clearly improves readability.
-
-Suggested checks before publishing changes:
-
-```bash
-# Run the help command.
-# Test with a small non-sensitive sample.
-# Confirm errors are clear when input is missing or invalid.
-```
-
-## Troubleshooting
-
-- If the command is not found, confirm the required toolchain is installed and available in your PATH.
-- If a file cannot be opened, check the path, permissions, and whether another program is locking it.
-- If a network-focused check fails, verify the hostname, scheme, connection, and permission to test that endpoint.
-- If output looks empty, retry with a smaller known-good sample input.
-
-## Known Limitations
-
-- Built for education and small authorized workflows, not enterprise monitoring.
-- Results depend on operating system permissions, platform APIs, and sample quality.
-- Some advanced features are intentionally omitted to keep the code approachable.
-- Findings should be reviewed by a human before making security decisions.
-
-## Disclaimer
-
-This project is for defensive learning, school assignments, and authorized administration. It does not include malware, credential theft, brute-force attacks, exploitation, payload delivery, persistence, bypass functionality, or unauthorized access functionality.
+[MIT License](LICENSE)
