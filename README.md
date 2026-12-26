@@ -1,8 +1,8 @@
-# Secretcheck
+<h1 align="center">Secretcheck</h1>
 
-![Python](https://img.shields.io/badge/Python-3.15%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555)
+<p align="center">Scan local source files for accidentally exposed secrets.</p>
 
-A lightweight local source-code checker for potential accidentally exposed secret-like patterns. Developed by [wqzx0](https://github.com/wqzx0).
+<p align="center">Python 3.15+ · CLI · <a href="https://github.com/wqzx0">WQZX</a></p>
 
 ## Features
 
@@ -33,4 +33,6 @@ python main.py --help
 
 Only inspect files you own or have permission to review. Results are informational. Detection is heuristic and can miss secrets or report false positives. Finding paths may be sensitive; rotate any genuine exposed credential.
 
-[MIT License](LICENSE)
+## License
+
+[MIT](LICENSE)
