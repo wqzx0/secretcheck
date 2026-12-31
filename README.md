@@ -12,9 +12,7 @@
 
 ## Quick start
 
-Recommended interpreter: Python 3.15.3 (`.python-version`).
-
-Requires Python 3.15+; standard library only.
+Only the Python standard library is required.
 
 ```bash
 git clone https://github.com/wqzx0/secretcheck.git
